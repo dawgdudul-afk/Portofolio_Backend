@@ -4,8 +4,8 @@
 module.exports = {
 async up(queryInterface) {
 await queryInterface.bulkInsert("Users", [{
-name: "Aji",
-email: "aji@mail.com",
+name: "Bima",
+email: "bima@mail.com",
 password_hash: "$2b$10$contohHashBcryptYangPanjang...",
 createdAt: new Date(),
 updatedAt: new Date()
